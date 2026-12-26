@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Attending [<u>Festival of Learning</u>](https://festival-of-learning-2026.info/) in Seoul, Korea 🇰🇷
+Attended [<u>Festival of Learning</u>](https://festival-of-learning-2026.info/) in Seoul, Korea 🇰🇷
